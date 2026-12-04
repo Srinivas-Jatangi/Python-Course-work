@@ -24,4 +24,4 @@ encapsulation means three
 
 private
 protected
-public
+public 
